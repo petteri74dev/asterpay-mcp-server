@@ -1,0 +1,22 @@
+# Smithery configuration for @asterpay/mcp-server
+# Zero-config: the server boots in budget-only mode with no API key.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      asterpayApiKey:
+        type: string
+        title: AsterPay API key
+        description: >-
+          Optional. Leave empty to run in budget-only mode (prepaid spending
+          with a hard cap, no account needed). Provide a key to enable account
+          features.
+    required: []
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@asterpay/mcp-server'],
+      env: config.asterpayApiKey ? { ASTERPAY_API_KEY: config.asterpayApiKey } : {}
+    })
