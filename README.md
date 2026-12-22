@@ -1,5 +1,7 @@
 # @asterpay/mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-petteri74dev-asterpay-mcp-server-12a44571/badge.svg)](https://www.tensorblock.co/mcp/servers/github-petteri74dev-asterpay-mcp-server-12a44571)
+
 > EUR settlement MCP server for AI agent commerce.
 
 The first MCP server that lets AI agents discover and buy from European merchants using the x402 protocol with EUR settlement via SEPA Instant.
